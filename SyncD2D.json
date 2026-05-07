@@ -1,0 +1,9 @@
+{
+    "version": "2.0",
+    "description": "Disk-to-disk file sync tool, speed optimized",
+    "homepage": "https://github.com/ArkParado/SyncD2D",
+    "license": "MIT",
+    "url": "https://github.com/ArkParado/SyncD2D/releases/download/v2.0/SyncD2D.exe",
+    "hash": "F7434BFBCCF65A475880EEB9F88DF8873DDEB628888EA174CDDCA1FCC4DAAEB5",
+    "bin": "SyncD2D.exe"
+}
